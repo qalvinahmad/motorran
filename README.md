@@ -8,7 +8,9 @@
 ## Features
 
 - Vehicle condition overview: oil, battery, brake pads and tyre pressure
+- Showroom view of your garage
 - Specification catalogue with side by side comparison
+- Mobile app with ride tracking, SOS and group positions
 - Printable vehicle report
 - Group touring rooms on a map
 - Browser dashcam
@@ -19,16 +21,16 @@ Live telemetry in the demo is simulated.
 ## Screens
 
 <p align="center">
-<img src="assets/previews/preview-1.png" width="410" alt="Telemetry">
-<img src="assets/previews/preview-2.png" width="410" alt="Specifications">
+<img src="assets/previews/preview-1.png" width="410" alt="Showroom">
+<img src="assets/previews/preview-2.png" width="410" alt="Overview">
 </p>
 <p align="center">
-<img src="assets/previews/preview-3.png" width="410" alt="Comparison">
-<img src="assets/previews/preview-4.png" width="410" alt="Report">
+<img src="assets/previews/preview-3.png" width="410" alt="Condition">
+<img src="assets/previews/preview-4.png" width="410" alt="Specifications">
 </p>
 <p align="center">
 <img src="assets/previews/preview-5.png" width="410" alt="Crash countdown">
-<img src="assets/previews/preview-6.png" width="190" alt="Phone">
+<img src="assets/previews/preview-6.png" width="190" alt="Mobile app">
 </p>
 
 ## Stack
